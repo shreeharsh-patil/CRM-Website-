@@ -1,0 +1,6 @@
+{
+  "name": "Halden — All-in-One Sales CRM",
+  "description": "Halden is an all-in-one revenue and sales CRM unifying outreach, workflow automation, live pipeline analytics, and stack integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
